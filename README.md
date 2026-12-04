@@ -2,7 +2,9 @@
 
 O crAPI é uma aplicação da OWASP com falhas intencionais. Escolhi cinco de seus desafios para desenvolver regras que reconhecessem abusos de API e verificar, nos registros do laboratório, quando a defesa conseguia intervir. Os casos cobrem a exposição de localizações e relatórios (BOLA), o excesso de pedidos de contato com o mecânico (DoS) e duas formas de injeção nas operações de cupom.
 
-**Índice** · [Laboratório](#laboratório) · [Detecção por cenário](#detecção-por-cenário) · [Painel operacional](#painel-operacional) · [Resultados](#resultados) · [Recomendações e relatórios](#recomendações-e-relatórios) · [Índice completo do projeto](docs/README.md)
+**Índice** · [Laboratório](#laboratório) · [Detecção por cenário](#detecção-por-cenário) · [Painel operacional](#painel-operacional) · [Resultados](#resultados) · [Recomendações e relatórios](#recomendações-e-relatórios)
+
+[Índice completo do projeto](docs/README.md)
 
 ## Laboratório
 
