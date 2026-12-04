@@ -4,7 +4,7 @@ O crAPI é uma aplicação da OWASP com falhas intencionais. Escolhi cinco de se
 
 **Índice** · [Laboratório](#laboratório) · [Detecção por cenário](#detecção-por-cenário) · [Painel operacional](#painel-operacional) · [Resultados](#resultados) · [Recomendações e relatórios](#recomendações-e-relatórios)
 
-[Índice completo do projeto](docs/README.md)
+**Índice Geral** . [Índice completo do projeto](docs/README.md)
 
 ## Laboratório
 
