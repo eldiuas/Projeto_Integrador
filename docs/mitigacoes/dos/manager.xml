@@ -1,0 +1,15 @@
+<!-- Copie os dois blocos internos para um ossec_config existente no Manager. -->
+<ossec_config>
+  <command>
+    <name>crapi-dos-block</name>
+    <executable>crapi-dos-block.exe</executable>
+    <timeout_allowed>yes</timeout_allowed>
+  </command>
+  <active-response>
+    <disabled>no</disabled>
+    <command>crapi-dos-block</command>
+    <location>local</location>
+    <rules_id>100123</rules_id>
+    <timeout>600</timeout>
+  </active-response>
+</ossec_config>

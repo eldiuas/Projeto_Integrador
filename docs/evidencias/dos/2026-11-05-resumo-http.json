@@ -1,0 +1,20 @@
+{
+  "provenance": "Resumo calculado das linhas HTTP originais preservadas.",
+  "source_file": "D:\\suricata\\log\\eve.json",
+  "capture_prefix": "2026-11-05T15:52:",
+  "method": "POST",
+  "endpoint": "/workshop/api/merchant/contact_mechanic",
+  "src_ip": "192.168.1.12",
+  "dest_ip": "192.168.1.5",
+  "dest_port": 8888,
+  "reported_requests": 44,
+  "http_event_count": 44,
+  "unique_flow_tx_pairs": 44,
+  "first_seen": "2026-11-05T15:52:16.057636-03:00",
+  "last_seen": "2026-11-05T15:52:43.651698-03:00",
+  "elapsed_seconds": 27.594,
+  "timestamp_precision_note": "Extremos com microssegundos originais. Duracao calculada com precisao de milissegundos.",
+  "http_status_counts": {
+    "200": 44
+  }
+}

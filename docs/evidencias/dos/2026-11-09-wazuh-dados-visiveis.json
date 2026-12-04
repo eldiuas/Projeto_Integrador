@@ -1,0 +1,108 @@
+{
+  "evidence_type": "transcription_of_wazuh_screenshots",
+  "test_date": "2026-11-09",
+  "organized_on": "2026-11-09",
+  "records": [
+    {
+      "screenshot": "2026-11-09-wazuh-medium-100122.png",
+      "provenance": "Campos legiveis transcritos da nova captura Wazuh. full_log conferido na linha original do EVE pelo timestamp e flow_id.",
+      "timestamp_note": "Timestamp externo normalizado para ISO 8601 em UTC-03:00.",
+      "wazuh_visible_fields": {
+        "full_log": "{\"timestamp\":\"2026-11-09T15:35:58.683539-0300\",\"flow_id\":1728480296626712,\"in_iface\":\"\\\\Device\\\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}\",\"event_type\":\"http\",\"src_ip\":\"192.168.1.12\",\"src_port\":37692,\"dest_ip\":\"192.168.1.5\",\"dest_port\":8888,\"proto\":\"TCP\",\"ip_v\":4,\"pkt_src\":\"wire/pcap\",\"tx_id\":0,\"http\":{\"hostname\":\"192.168.1.5\",\"http_port\":8888,\"url\":\"/workshop/api/merchant/contact_mechanic\",\"http_user_agent\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\",\"http_content_type\":\"application/json\",\"http_refer\":\"http://192.168.1.5:8888/contact-mechanic?VIN=YM4R2K3P1TU6NA28S\",\"http_method\":\"POST\",\"protocol\":\"HTTP/1.1\",\"status\":200,\"length\":172}}",
+        "id": "1794249361.362072",
+        "input.type": "log",
+        "location": "D:\\suricata\\log\\eve.json",
+        "manager.name": "ip-172-31-18-54",
+        "rule.description": "crAPI: possivel DoS Medium. Pelo menos 20 POSTs para contact_mechanic em 60 segundos, de 192.168.1.12 para 192.168.1.5.",
+        "rule.firedtimes": 1,
+        "rule.frequency": 20,
+        "rule.groups": [
+          "ids",
+          "suricata",
+          "crapi",
+          "crapi_dos",
+          "crapi_contact_mechanic_post",
+          "crapi_dos_medium"
+        ],
+        "rule.id": "100122",
+        "rule.level": 7,
+        "rule.mail": false,
+        "timestamp": "2026-11-09T15:36:01.023-03:00",
+        "decoder.name": "json"
+      },
+      "previous_output_visible_complete_lines": [
+        "{\"timestamp\":\"2026-11-09T15:35:57.334444-0300\",\"flow_id\":1505349193829637,\"in_iface\":\"\\\\Device\\\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}\",\"event_type\":\"http\",\"src_ip\":\"192.168.1.12\",\"src_port\":37670,\"dest_ip\":\"192.168.1.5\",\"dest_port\":8888,\"proto\":\"TCP\",\"ip_v\":4,\"pkt_src\":\"wire/pcap\",\"tx_id\":0,\"http\":{\"hostname\":\"192.168.1.5\",\"http_port\":8888,\"url\":\"/workshop/api/merchant/contact_mechanic\",\"http_user_agent\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\",\"http_content_type\":\"application/json\",\"http_refer\":\"http://192.168.1.5:8888/contact-mechanic?VIN=YM4R2K3P1TU6NA28S\",\"http_method\":\"POST\",\"protocol\":\"HTTP/1.1\",\"status\":200,\"length\":172}}"
+      ],
+      "previous_output_complete": false,
+      "missing_content": "Restante do previous_output e campos fora da captura."
+    },
+    {
+      "screenshot": "2026-11-09-wazuh-low-100121.png",
+      "provenance": "Campos legiveis transcritos da nova captura Wazuh. full_log conferido na linha original do EVE pelo timestamp e flow_id.",
+      "timestamp_note": "Timestamp externo normalizado para ISO 8601 em UTC-03:00.",
+      "wazuh_visible_fields": {
+        "full_log": "{\"timestamp\":\"2026-11-09T15:36:04.110413-0300\",\"flow_id\":979090658911522,\"in_iface\":\"\\\\Device\\\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}\",\"event_type\":\"http\",\"src_ip\":\"192.168.1.12\",\"src_port\":48186,\"dest_ip\":\"192.168.1.5\",\"dest_port\":8888,\"proto\":\"TCP\",\"ip_v\":4,\"pkt_src\":\"wire/pcap\",\"tx_id\":0,\"http\":{\"hostname\":\"192.168.1.5\",\"http_port\":8888,\"url\":\"/workshop/api/merchant/contact_mechanic\",\"http_user_agent\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\",\"http_content_type\":\"application/json\",\"http_refer\":\"http://192.168.1.5:8888/contact-mechanic?VIN=YM4R2K3P1TU6NA28S\",\"http_method\":\"POST\",\"protocol\":\"HTTP/1.1\",\"status\":200,\"length\":172}}",
+        "id": "1794249365.371548",
+        "input.type": "log",
+        "location": "D:\\suricata\\log\\eve.json",
+        "manager.name": "ip-172-31-18-54",
+        "rule.description": "crAPI: possivel DoS Low. Pelo menos 10 POSTs para contact_mechanic em 60 segundos, de 192.168.1.12 para 192.168.1.5.",
+        "rule.firedtimes": 3,
+        "rule.frequency": 10,
+        "rule.groups": [
+          "ids",
+          "suricata",
+          "crapi",
+          "crapi_dos",
+          "crapi_contact_mechanic_post",
+          "crapi_dos_low"
+        ],
+        "rule.id": "100121",
+        "rule.level": 3,
+        "rule.mail": false,
+        "timestamp": "2026-11-09T15:36:05.346-03:00"
+      },
+      "previous_output_visible_complete_lines": [
+        "{\"timestamp\":\"2026-11-09T15:36:03.440162-0300\",\"flow_id\":980202287145393,\"in_iface\":\"\\\\Device\\\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}\",\"event_type\":\"http\",\"src_ip\":\"192.168.1.12\",\"src_port\":48176,\"dest_ip\":\"192.168.1.5\",\"dest_port\":8888,\"proto\":\"TCP\",\"ip_v\":4,\"pkt_src\":\"wire/pcap\",\"tx_id\":0,\"http\":{\"hostname\":\"192.168.1.5\",\"http_port\":8888,\"url\":\"/workshop/api/merchant/contact_mechanic\",\"http_user_agent\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\",\"http_content_type\":\"application/json\",\"http_refer\":\"http://192.168.1.5:8888/contact-mechanic?VIN=YM4R2K3P1TU6NA28S\",\"http_method\":\"POST\",\"protocol\":\"HTTP/1.1\",\"status\":200,\"length\":172}}"
+      ],
+      "previous_output_complete": false,
+      "missing_content": "Restante do previous_output e campos fora da captura."
+    },
+    {
+      "screenshot": "2026-11-09-wazuh-high-100123.png",
+      "provenance": "Campos legiveis transcritos da nova captura Wazuh. full_log conferido na linha original do EVE pelo timestamp e flow_id.",
+      "timestamp_note": "Timestamp externo normalizado para ISO 8601 em UTC-03:00.",
+      "wazuh_visible_fields": {
+        "full_log": "{\"timestamp\":\"2026-11-09T15:36:11.381009-0300\",\"flow_id\":945237156334159,\"in_iface\":\"\\\\Device\\\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}\",\"event_type\":\"http\",\"src_ip\":\"192.168.1.12\",\"src_port\":32830,\"dest_ip\":\"192.168.1.5\",\"dest_port\":8888,\"proto\":\"TCP\",\"ip_v\":4,\"pkt_src\":\"wire/pcap\",\"tx_id\":0,\"http\":{\"hostname\":\"192.168.1.5\",\"http_port\":8888,\"url\":\"/workshop/api/merchant/contact_mechanic\",\"http_user_agent\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\",\"http_content_type\":\"application/json\",\"http_refer\":\"http://192.168.1.5:8888/contact-mechanic?VIN=YM4R2K3P1TU6NA28S\",\"http_method\":\"POST\",\"protocol\":\"HTTP/1.1\",\"status\":200,\"length\":172}}",
+        "id": "1794249374.379610",
+        "input.type": "log",
+        "location": "D:\\suricata\\log\\eve.json",
+        "manager.name": "ip-172-31-18-54",
+        "rule.description": "crAPI: possivel DoS High. Pelo menos 40 POSTs para contact_mechanic em 60 segundos, de 192.168.1.12 para 192.168.1.5.",
+        "rule.firedtimes": 1,
+        "rule.frequency": 40,
+        "rule.groups": [
+          "ids",
+          "suricata",
+          "crapi",
+          "crapi_dos",
+          "crapi_contact_mechanic_post",
+          "crapi_dos_high"
+        ],
+        "rule.id": "100123",
+        "rule.level": 12,
+        "rule.mail": true,
+        "timestamp": "2026-11-09T15:36:14.749-03:00",
+        "decoder.name": "json",
+        "data.src_port": 32830,
+        "data.timestamp": "2026-11-09T15:36:11.381-03:00",
+        "data.tx_id": 0
+      },
+      "previous_output_visible_complete_lines": [
+        "{\"timestamp\":\"2026-11-09T15:36:09.823143-0300\",\"flow_id\":375294863683501,\"in_iface\":\"\\\\Device\\\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}\",\"event_type\":\"http\",\"src_ip\":\"192.168.1.12\",\"src_port\":32806,\"dest_ip\":\"192.168.1.5\",\"dest_port\":8888,\"proto\":\"TCP\",\"ip_v\":4,\"pkt_src\":\"wire/pcap\",\"tx_id\":0,\"http\":{\"hostname\":\"192.168.1.5\",\"http_port\":8888,\"url\":\"/workshop/api/merchant/contact_mechanic\",\"http_user_agent\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\",\"http_content_type\":\"application/json\",\"http_refer\":\"http://192.168.1.5:8888/contact-mechanic?VIN=YM4R2K3P1TU6NA28S\",\"http_method\":\"POST\",\"protocol\":\"HTTP/1.1\",\"status\":200,\"length\":172}}"
+      ],
+      "previous_output_complete": false,
+      "missing_content": "Restante do previous_output e campos fora da captura."
+    }
+  ]
+}

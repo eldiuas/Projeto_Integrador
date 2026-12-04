@@ -1,0 +1,37 @@
+{
+  "provenance": "Imagens fornecidas pelo executor. As imagens incluídas foram copiadas sem edição. Os arquivos listados como originais locais são representados na PoC por uma síntese.",
+  "files": [
+    {
+      "original_attachment": "codex-clipboard-26ce35f1-1b14-4d34-a5f6-6ad701c76007.png",
+      "file": "03-wazuh-regra-critical.png",
+      "sha256": "82c4a680b2be4e45ec52d7181e1e4a51d06d2a792bd3d263b6e1d7e2ae791415",
+      "modified": false
+    },
+    {
+      "original_attachment": "codex-clipboard-b916bf8c-4dd3-470e-9deb-069bd83eff12.png",
+      "file": "04-wazuh-metadados.png",
+      "sha256": "e49b7716313448a40f496907ec3fe5ac9012ded6a0b14e0e5c367821b8025c01",
+      "modified": false
+    }
+  ],
+  "local_originals": [
+    {
+      "original_attachment": "codex-clipboard-32e386a5-ce80-40c5-bf92-d20836859369.jpg",
+      "file": "01-sqlmap-execucao.jpg",
+      "sha256": "ac73f005138a93d14d4e23f86da52ae7de1b36f0c80558f13ee39338c5a6b65d",
+      "modified": false
+    },
+    {
+      "original_attachment": "codex-clipboard-ed3327b5-ec9c-42b8-aa6c-35be0283f949.jpg",
+      "file": "02-sqlmap-resultados.jpg",
+      "sha256": "cc1adb5e17d443f1089d5741e78ceefb787b00f585e1aae3e6d63351d439beae",
+      "modified": false
+    },
+    {
+      "original_attachment": "codex-clipboard-c5caceb0-5e76-485c-99e3-dbc4a32c8abe.png",
+      "file": "05-wazuh-body-resposta.png",
+      "sha256": "04b70516032d9a37be7c902f7be17296cadd01d16c48690315213a31bd1cc106",
+      "modified": false
+    }
+  ]
+}

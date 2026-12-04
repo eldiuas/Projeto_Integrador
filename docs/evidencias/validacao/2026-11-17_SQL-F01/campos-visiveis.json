@@ -1,0 +1,121 @@
+{
+  "provenance": {
+    "type": "transcricao_parcial_de_capturas",
+    "not_original_export": true,
+    "sources": [
+      "03-wazuh-regra-critical.png",
+      "04-wazuh-metadados.png"
+    ],
+    "note": "Campos legíveis dos prints; full_log está parcialmente cortado. Não é exportação integral do Wazuh nem log bruto obtido do sensor.",
+    "local_sources": [
+      "01-sqlmap-execucao.jpg",
+      "02-sqlmap-resultados.jpg",
+      "05-wazuh-body-resposta.png"
+    ]
+  },
+  "tool": {
+    "name": "sqlmap",
+    "version": "1.10.4#stable",
+    "date": "2026-11-17",
+    "displayed_start": "16:06:05",
+    "displayed_end": "16:06:37",
+    "terminal_timezone": "Não indicado no terminal; contexto do laboratório UTC-03.",
+    "parameter": "JSON coupon_code (custom POST)",
+    "reported_techniques": [
+      "boolean-based blind",
+      "stacked queries",
+      "time-based blind",
+      "UNION query"
+    ],
+    "reported_backend": "PostgreSQL",
+    "web_technology": "OpenResty 1.27.1.2",
+    "reported_identification_requests": 44,
+    "http_error_counters": {
+      "400": 43,
+      "500": 14
+    },
+    "count_note": "Os contadores do terminal têm contextos distintos; não são tratados como total de tráfego EVE nem número de ataques detectados."
+  },
+  "wazuh": {
+    "id": "1794942399.174464",
+    "index": "wazuh-alerts-4.x-2026.11.17",
+    "timestamp_display": "2026-11-17 16:06:39.241",
+    "display_timezone": "UTC-03 conforme contexto do laboratório",
+    "agent": {
+      "id": "001",
+      "name": "DESKTOP-TADE2MI",
+      "ip": "192.168.1.5"
+    },
+    "manager": "ip-172-31-18-54",
+    "decoder": "json",
+    "location": "D:\\suricata\\log\\eve.json",
+    "rule": {
+      "id": "100133",
+      "level": 15,
+      "label": "Critical",
+      "firedtimes": 17,
+      "mail": true,
+      "description": "crAPI: possivel SQLi Critical. Tres ou mais categorias de indicios no body. Origem 192.168.1.12, endpoint /workshop/api/shop/apply_coupon. Nao confirma exploracao.",
+      "groups": [
+        "ids",
+        "suricata",
+        "crapi",
+        "crapi_injection",
+        "crapi_sqli",
+        "crapi_injection_critical"
+      ]
+    }
+  },
+  "eve_fields": {
+    "timestamp": "2026-11-17T16:06:37.257857-0300",
+    "flow_id": "1370461284229711",
+    "tx_id": 0,
+    "event_type": "alert",
+    "src_ip": "192.168.1.12",
+    "src_port": 59620,
+    "dest_ip": "192.168.1.5",
+    "dest_port": 8888,
+    "proto": "TCP",
+    "ip_v": 4,
+    "pkt_src": "wire/pcap",
+    "direction": "to_server",
+    "alert": {
+      "signature_id": 1000011,
+      "signature": "CRAPI OBSERVATION coupon application request body",
+      "action": "allowed",
+      "severity": 3,
+      "gid": 1,
+      "rev": 1
+    },
+    "http": {
+      "http_method": "POST",
+      "url": "/workshop/api/shop/apply_coupon",
+      "hostname": "192.168.1.5",
+      "http_port": 8888,
+      "http_user_agent": "sqlmap/1.10.4#stable (https://sqlmap.org)",
+      "http_content_type": "text/html",
+      "status": 500,
+      "length": 159,
+      "protocol": "HTTP/1.1"
+    },
+    "body_observed_tokens": [
+      "'",
+      "UNION ALL SELECT",
+      "CHR",
+      "AURORA_VERSION",
+      "--"
+    ],
+    "response_body_summary": "HTML Server Error (500)",
+    "flow_start": "2026-11-17T16:06:36.646765-0300"
+  },
+  "scope": {
+    "validated": "Alerta real SQL Critical 100133 em tráfego apresentado como execução SQLmap.",
+    "not_validated": [
+      "NoSQL",
+      "SQL Medium e High ao vivo",
+      "bloqueio",
+      "cobertura de todos os payloads",
+      "entrega de email"
+    ]
+  }
+}

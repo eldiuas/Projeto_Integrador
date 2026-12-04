@@ -1,0 +1,9 @@
+PROJETO INTEGRADOR — ENCERRAMENTO
+
+Projeto finalizado. A apresentação principal está em README.md.
+
+Relatório executivo e painel de indicadores — docs/relatorios/EXECUTIVO.md
+Relatório técnico — docs/relatorios/TECNICO.md
+Cobertura dos cinco desafios — docs/PLANO-DETECCAO-CRAPI.md
+Caderno de testes e evidências — docs/caderno-de-testes/README.md
+Mitigações documentadas — docs/mitigacoes/bola, docs/mitigacoes/dos e docs/mitigacoes/sql

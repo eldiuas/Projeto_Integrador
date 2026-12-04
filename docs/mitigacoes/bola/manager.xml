@@ -1,0 +1,13 @@
+<ossec_config>
+  <command>
+    <name>crapi-bola-block</name>
+    <executable>crapi-bola-block.exe</executable>
+    <timeout_allowed>no</timeout_allowed>
+  </command>
+  <active-response>
+    <disabled>no</disabled>
+    <command>crapi-bola-block</command>
+    <location>local</location>
+    <rules_id>100103,100112</rules_id>
+  </active-response>
+</ossec_config>

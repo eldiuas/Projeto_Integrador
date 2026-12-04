@@ -1,0 +1,8 @@
+# Saída Lua configurada no IDS em 27/11/2026.
+outputs:
+  - lua:
+      enabled: yes
+      scripts-dir: D:/projetoIntegrador/docs/caderno-de-testes/regras/vehicle-token
+      scripts:
+        - vehicle-token.lua
+        - report-token.lua

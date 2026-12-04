@@ -1,0 +1,5 @@
+# Alertas de BOLA no Wazuh
+
+**Veículos · 28/11/2026.** A regra 100103 registrou o mesmo hash de token em consultas a dois veículos. A captura do Manager mostra nível 12 (High). O Suricata registrou HTTP 403 em uma consulta posterior à instalação do bloqueio. [Alerta 100103](2026-11-28-wazuh-100103.png) · [Respostas HTTP](2026-11-28-suricata-http.png)
+
+**Relatórios de mecânicos · 03/12/2026.** A primeira captura mostra a enumeração dos IDs 1 a 5 pela mesma credencial em 7,60 s. A segunda mostra a classificação do mesmo evento pelo Manager: regra 100112, nível 12 (High). O agente registrou a instalação do bloqueio. O ID 6 ainda recebeu HTTP 200 e o ID 7 recebeu HTTP 500, cuja causa ficou indeterminada. [Correlação por token](relatorios/2026-12-03-relatorios-correlacao.png) · [Alerta High 100112](relatorios/2026-12-03-relatorios-regra.png) · [Respostas HTTP](relatorios/2026-12-03-relatorios-suricata.png) · [Registro do agente](../../mitigacoes/bola/evidencias/2026-12-03-relatorios-agente.jsonl)

@@ -1,0 +1,40 @@
+<group name="ids,suricata,crapi,crapi_dos,crapi_contact_mechanic_post,">
+
+  <!-- Mantem os POSTs no historico de correlacao. -->
+  <rule id="100120" level="1">
+    <if_sid>86602</if_sid>
+    <field name="http.http_method" type="pcre2">^POST$</field>
+    <field name="http.url" type="pcre2">^/workshop/api/merchant/contact_mechanic(?:\?[^#]*)?$</field>
+    <field name="dest_port" type="pcre2">^8888$</field>
+    <description>crAPI: POST no endpoint contact_mechanic.</description>
+  </rule>
+
+  <!-- Carregar na ordem Low, Medium, High para incluir os niveis anteriores no historico. -->
+  <rule id="100121" level="3" frequency="10" timeframe="60">
+    <if_sid>100120</if_sid>
+    <if_matched_group>crapi_contact_mechanic_post</if_matched_group>
+    <same_field>src_ip</same_field>
+    <same_field>dest_ip</same_field>
+    <description>crAPI: possivel DoS Low. Pelo menos 10 POSTs para contact_mechanic em 60 segundos, de $(src_ip) para $(dest_ip).</description>
+    <group>crapi_dos_low,</group>
+  </rule>
+
+  <rule id="100122" level="7" frequency="20" timeframe="60">
+    <if_sid>100120</if_sid>
+    <if_matched_group>crapi_contact_mechanic_post</if_matched_group>
+    <same_field>src_ip</same_field>
+    <same_field>dest_ip</same_field>
+    <description>crAPI: possivel DoS Medium. Pelo menos 20 POSTs para contact_mechanic em 60 segundos, de $(src_ip) para $(dest_ip).</description>
+    <group>crapi_dos_medium,</group>
+  </rule>
+
+  <rule id="100123" level="12" frequency="40" timeframe="60">
+    <if_sid>100120</if_sid>
+    <if_matched_group>crapi_contact_mechanic_post</if_matched_group>
+    <same_field>src_ip</same_field>
+    <same_field>dest_ip</same_field>
+    <description>crAPI: possivel DoS High. Pelo menos 40 POSTs para contact_mechanic em 60 segundos, de $(src_ip) para $(dest_ip).</description>
+    <group>crapi_dos_high,</group>
+  </rule>
+
+</group>

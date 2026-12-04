@@ -1,0 +1,426 @@
+{
+  "validation": "Local PCRE2 and rule condition chain; not Wazuh runtime",
+  "passed": 84,
+  "cases": [
+    {
+      "name": "SQL categories 0",
+      "expectedRule": 100130,
+      "expectedLevel": 0
+    },
+    {
+      "name": "NoSQL categories 0",
+      "expectedRule": 100130,
+      "expectedLevel": 0
+    },
+    {
+      "name": "SQL categories 1",
+      "expectedRule": 100131,
+      "expectedLevel": 7
+    },
+    {
+      "name": "NoSQL categories 1",
+      "expectedRule": 100134,
+      "expectedLevel": 7
+    },
+    {
+      "name": "SQL categories 2",
+      "expectedRule": 100131,
+      "expectedLevel": 7
+    },
+    {
+      "name": "NoSQL categories 2",
+      "expectedRule": 100134,
+      "expectedLevel": 7
+    },
+    {
+      "name": "SQL categories 3",
+      "expectedRule": 100132,
+      "expectedLevel": 12
+    },
+    {
+      "name": "NoSQL categories 3",
+      "expectedRule": 100135,
+      "expectedLevel": 12
+    },
+    {
+      "name": "SQL categories 4",
+      "expectedRule": 100131,
+      "expectedLevel": 7
+    },
+    {
+      "name": "NoSQL categories 4",
+      "expectedRule": 100134,
+      "expectedLevel": 7
+    },
+    {
+      "name": "SQL categories 5",
+      "expectedRule": 100132,
+      "expectedLevel": 12
+    },
+    {
+      "name": "NoSQL categories 5",
+      "expectedRule": 100135,
+      "expectedLevel": 12
+    },
+    {
+      "name": "SQL categories 6",
+      "expectedRule": 100132,
+      "expectedLevel": 12
+    },
+    {
+      "name": "NoSQL categories 6",
+      "expectedRule": 100135,
+      "expectedLevel": 12
+    },
+    {
+      "name": "SQL categories 7",
+      "expectedRule": 100133,
+      "expectedLevel": 15
+    },
+    {
+      "name": "NoSQL categories 7",
+      "expectedRule": 100136,
+      "expectedLevel": 15
+    },
+    {
+      "name": "SQL categories 8",
+      "expectedRule": 100131,
+      "expectedLevel": 7
+    },
+    {
+      "name": "NoSQL categories 8",
+      "expectedRule": 100134,
+      "expectedLevel": 7
+    },
+    {
+      "name": "SQL categories 9",
+      "expectedRule": 100132,
+      "expectedLevel": 12
+    },
+    {
+      "name": "NoSQL categories 9",
+      "expectedRule": 100135,
+      "expectedLevel": 12
+    },
+    {
+      "name": "SQL categories 10",
+      "expectedRule": 100132,
+      "expectedLevel": 12
+    },
+    {
+      "name": "NoSQL categories 10",
+      "expectedRule": 100135,
+      "expectedLevel": 12
+    },
+    {
+      "name": "SQL categories 11",
+      "expectedRule": 100133,
+      "expectedLevel": 15
+    },
+    {
+      "name": "NoSQL categories 11",
+      "expectedRule": 100136,
+      "expectedLevel": 15
+    },
+    {
+      "name": "SQL categories 12",
+      "expectedRule": 100132,
+      "expectedLevel": 12
+    },
+    {
+      "name": "NoSQL categories 12",
+      "expectedRule": 100135,
+      "expectedLevel": 12
+    },
+    {
+      "name": "SQL categories 13",
+      "expectedRule": 100133,
+      "expectedLevel": 15
+    },
+    {
+      "name": "NoSQL categories 13",
+      "expectedRule": 100136,
+      "expectedLevel": 15
+    },
+    {
+      "name": "SQL categories 14",
+      "expectedRule": 100133,
+      "expectedLevel": 15
+    },
+    {
+      "name": "NoSQL categories 14",
+      "expectedRule": 100136,
+      "expectedLevel": 15
+    },
+    {
+      "name": "SQL categories 15",
+      "expectedRule": 100133,
+      "expectedLevel": 15
+    },
+    {
+      "name": "NoSQL categories 15",
+      "expectedRule": 100136,
+      "expectedLevel": 15
+    },
+    {
+      "name": "SQL categories 16",
+      "expectedRule": 100131,
+      "expectedLevel": 7
+    },
+    {
+      "name": "NoSQL categories 16",
+      "expectedRule": 100134,
+      "expectedLevel": 7
+    },
+    {
+      "name": "SQL categories 17",
+      "expectedRule": 100132,
+      "expectedLevel": 12
+    },
+    {
+      "name": "NoSQL categories 17",
+      "expectedRule": 100135,
+      "expectedLevel": 12
+    },
+    {
+      "name": "SQL categories 18",
+      "expectedRule": 100132,
+      "expectedLevel": 12
+    },
+    {
+      "name": "NoSQL categories 18",
+      "expectedRule": 100135,
+      "expectedLevel": 12
+    },
+    {
+      "name": "SQL categories 19",
+      "expectedRule": 100133,
+      "expectedLevel": 15
+    },
+    {
+      "name": "NoSQL categories 19",
+      "expectedRule": 100136,
+      "expectedLevel": 15
+    },
+    {
+      "name": "SQL categories 20",
+      "expectedRule": 100132,
+      "expectedLevel": 12
+    },
+    {
+      "name": "NoSQL categories 20",
+      "expectedRule": 100135,
+      "expectedLevel": 12
+    },
+    {
+      "name": "SQL categories 21",
+      "expectedRule": 100133,
+      "expectedLevel": 15
+    },
+    {
+      "name": "NoSQL categories 21",
+      "expectedRule": 100136,
+      "expectedLevel": 15
+    },
+    {
+      "name": "SQL categories 22",
+      "expectedRule": 100133,
+      "expectedLevel": 15
+    },
+    {
+      "name": "NoSQL categories 22",
+      "expectedRule": 100136,
+      "expectedLevel": 15
+    },
+    {
+      "name": "SQL categories 23",
+      "expectedRule": 100133,
+      "expectedLevel": 15
+    },
+    {
+      "name": "NoSQL categories 23",
+      "expectedRule": 100136,
+      "expectedLevel": 15
+    },
+    {
+      "name": "SQL categories 24",
+      "expectedRule": 100132,
+      "expectedLevel": 12
+    },
+    {
+      "name": "NoSQL categories 24",
+      "expectedRule": 100135,
+      "expectedLevel": 12
+    },
+    {
+      "name": "SQL categories 25",
+      "expectedRule": 100133,
+      "expectedLevel": 15
+    },
+    {
+      "name": "NoSQL categories 25",
+      "expectedRule": 100136,
+      "expectedLevel": 15
+    },
+    {
+      "name": "SQL categories 26",
+      "expectedRule": 100133,
+      "expectedLevel": 15
+    },
+    {
+      "name": "NoSQL categories 26",
+      "expectedRule": 100136,
+      "expectedLevel": 15
+    },
+    {
+      "name": "SQL categories 27",
+      "expectedRule": 100133,
+      "expectedLevel": 15
+    },
+    {
+      "name": "NoSQL categories 27",
+      "expectedRule": 100136,
+      "expectedLevel": 15
+    },
+    {
+      "name": "SQL categories 28",
+      "expectedRule": 100133,
+      "expectedLevel": 15
+    },
+    {
+      "name": "NoSQL categories 28",
+      "expectedRule": 100136,
+      "expectedLevel": 15
+    },
+    {
+      "name": "SQL categories 29",
+      "expectedRule": 100133,
+      "expectedLevel": 15
+    },
+    {
+      "name": "NoSQL categories 29",
+      "expectedRule": 100136,
+      "expectedLevel": 15
+    },
+    {
+      "name": "SQL categories 30",
+      "expectedRule": 100133,
+      "expectedLevel": 15
+    },
+    {
+      "name": "NoSQL categories 30",
+      "expectedRule": 100136,
+      "expectedLevel": 15
+    },
+    {
+      "name": "SQL categories 31",
+      "expectedRule": 100133,
+      "expectedLevel": 15
+    },
+    {
+      "name": "NoSQL categories 31",
+      "expectedRule": 100136,
+      "expectedLevel": 15
+    },
+    {
+      "name": "Screenshot SQL version",
+      "expectedRule": 100133,
+      "expectedLevel": 15
+    },
+    {
+      "name": "Screenshot NoSQL ne",
+      "expectedRule": 100134,
+      "expectedLevel": 7
+    },
+    {
+      "name": "Repeated quotes are one category",
+      "expectedRule": 100131,
+      "expectedLevel": 7
+    },
+    {
+      "name": "Repeated comparisons one category",
+      "expectedRule": 100134,
+      "expectedLevel": 7
+    },
+    {
+      "name": "OR substring is normal",
+      "expectedRule": 100130,
+      "expectedLevel": 0
+    },
+    {
+      "name": "Standalone OR is not boolean comparison",
+      "expectedRule": 100130,
+      "expectedLevel": 0
+    },
+    {
+      "name": "Plain invalid coupon bingus",
+      "expectedRule": 100130,
+      "expectedLevel": 0
+    },
+    {
+      "name": "SQL in different field not coupon",
+      "expectedRule": 100130,
+      "expectedLevel": 0
+    },
+    {
+      "name": "Escaped quote inside coupon plus SQL",
+      "expectedRule": 100131,
+      "expectedLevel": 7
+    },
+    {
+      "name": "NoSQL operator as string is normal",
+      "expectedRule": 100130,
+      "expectedLevel": 0
+    },
+    {
+      "name": "NoSQL fake key in string is normal",
+      "expectedRule": 100130,
+      "expectedLevel": 0
+    },
+    {
+      "name": "Top level query operator",
+      "expectedRule": 100134,
+      "expectedLevel": 7
+    },
+    {
+      "name": "Literal JSON unicode apostrophe",
+      "expectedRule": 100131,
+      "expectedLevel": 7
+    },
+    {
+      "name": "Two categories with unicode separator",
+      "expectedRule": 100132,
+      "expectedLevel": 12
+    },
+    {
+      "name": "Formatted multiline JSON",
+      "expectedRule": 100133,
+      "expectedLevel": 15
+    },
+    {
+      "name": "Query string accepted",
+      "expectedRule": 100133,
+      "expectedLevel": 15
+    },
+    {
+      "name": "Wrong HTTP method",
+      "expectedRule": 100130,
+      "expectedLevel": 0
+    },
+    {
+      "name": "Wrong endpoint",
+      "expectedRule": 100130,
+      "expectedLevel": 0
+    },
+    {
+      "name": "Wrong destination port",
+      "expectedRule": 100130,
+      "expectedLevel": 0
+    },
+    {
+      "name": "SQL response only",
+      "expectedRule": 100130,
+      "expectedLevel": 0
+    }
+  ]
+}

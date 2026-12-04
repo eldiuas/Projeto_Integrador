@@ -1,0 +1,12 @@
+<!-- Trechos usados na coleta e na resposta do agente Windows 001. -->
+<ossec_config>
+  <localfile>
+    <log_format>json</log_format>
+    <location>D:\suricata\log\eve.json</location>
+  </localfile>
+  <active-response>
+    <disabled>no</disabled>
+    <ca_store>wpk_root.pem</ca_store>
+    <ca_verification>yes</ca_verification>
+  </active-response>
+</ossec_config>

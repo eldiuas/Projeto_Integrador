@@ -1,0 +1,5 @@
+<!-- Candidate fragment for the Windows agent ossec_config. -->
+<localfile>
+  <location>D:\suricata\log\crapi-vehicle-token.jsonl</location>
+  <log_format>json</log_format>
+</localfile>

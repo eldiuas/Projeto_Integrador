@@ -1,0 +1,2 @@
+{"timestamp":"2026-11-28T15:00:40.353100-0300","flow_id":53071929093152,"tx_id":0,"event_type":"alert","src_ip":"192.168.1.2","src_port":33186,"dest_ip":"192.168.1.5","dest_port":8888,"method":"POST","url":"/workshop/api/shop/apply_coupon","status":403,"suricata_sid":1000011}
+{"timestamp":"2026-11-28T15:00:40.353100-0300","flow_id":53071929093152,"tx_id":0,"event_type":"http","src_ip":"192.168.1.2","src_port":33186,"dest_ip":"192.168.1.5","dest_port":8888,"method":"POST","url":"/workshop/api/shop/apply_coupon","status":403,"suricata_sid":null}

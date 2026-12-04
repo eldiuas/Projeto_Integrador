@@ -1,0 +1,4 @@
+# Observation only: collect non-empty HTTP request bodies for Wazuh analysis.
+# These SIDs do not indicate SQL/NoSQL injection by themselves.
+alert http any any -> $HOME_NET 8888 (msg:"CRAPI OBSERVATION coupon validation request body"; flow:established,to_server; http.method; content:"POST"; bsize:4; http.uri; content:"/community/api/v2/coupon/validate-coupon"; startswith; fast_pattern; pcre:"/^\/community\/api\/v2\/coupon\/validate-coupon(?:\?[^#]*)?$/"; http.request_body; bsize:>0; priority:3; sid:1000010; rev:1;)
+alert http any any -> $HOME_NET 8888 (msg:"CRAPI OBSERVATION coupon application request body"; flow:established,to_server; http.method; content:"POST"; bsize:4; http.uri; content:"/workshop/api/shop/apply_coupon"; startswith; fast_pattern; pcre:"/^\/workshop\/api\/shop\/apply_coupon(?:\?[^#]*)?$/"; http.request_body; bsize:>0; priority:3; sid:1000011; rev:1;)

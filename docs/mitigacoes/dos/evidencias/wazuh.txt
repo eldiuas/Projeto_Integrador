@@ -1,0 +1,226 @@
+	Nov 26, 2026 @ 16:54:42.641
+	
+
+input.type:
+    log
+agent.ip:
+    192.168.1.5
+agent.name:
+    DESKTOP-TADE2MI
+agent.id:
+    001
+previous_output:
+    {"timestamp":"2026-11-26T16:54:40.095655-0300","flow_id":76604023489310,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":41216,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}} {"timestamp":"2026-11-26T16:54:39.486623-0300","flow_id":2056193149594187,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":55914,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}} {"timestamp":"2026-11-26T16:54:38.870471-0300","flow_id":1701289735472192,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":55910,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}} {"timestamp":"2026-11-26T16:54:37.774703-0300","flow_id":1.59151399459875e+15,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":55896,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}} {"timestamp":"2026-11-26T16:54:36.986633-0300","flow_id":1296972963341848,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":55888,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}} {"timestamp":"2026-11-26T16:54:36.389718-0300","flow_id":1316286247054939,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":55872,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}} {"timestamp":"2026-11-26T16:54:35.690828-0300","flow_id":917755337465578,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":55870,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}} {"timestamp":"2026-11-26T16:54:34.798872-0300","flow_id":681144033158369,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":55858,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}} {"timestamp":"2026-11-26T16:54:34.093890-0300","flow_id":574994351869633,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":55850,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}} {"timestamp":"2026-11-26T16:54:33.393848-0300","flow_id":486713449631578,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":55834,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}} {"timestamp":"2026-11-26T16:54:32.693759-0300","flow_id":86356843248565,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":55832,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}}
+manager.name:
+    ip-172-31-18-54
+data.tx_id:
+    0
+data.ip_v:
+    4
+data.in_iface:
+    \Device\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}
+data.src_ip:
+    192.168.1.12
+data.src_port:
+    41226
+data.event_type:
+    http
+data.flow_id:
+    222562275904412.000000
+data.dest_ip:
+    192.168.1.5
+data.proto:
+    TCP
+data.http.hostname:
+    192.168.1.5
+data.http.protocol:
+    HTTP/1.1
+data.http.http_method:
+    POST
+data.http.http_content_type:
+    application/json
+data.http.http_refer:
+    http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70
+data.http.length:
+    172
+data.http.http_port:
+    8888
+data.http.url:
+    /workshop/api/merchant/contact_mechanic
+data.http.http_user_agent:
+    Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+data.http.status:
+    200
+data.dest_port:
+    8888
+data.pkt_src:
+    wire/pcap
+data.timestamp:
+    Nov 26, 2026 @ 16:54:40.780
+rule.firedtimes:
+    1
+rule.mail:
+    true
+rule.level:
+    12
+rule.description:
+    crAPI: possivel DoS High. Pelo menos 40 POSTs para contact_mechanic em 60 segundos, de 192.168.1.12 para 192.168.1.5.
+rule.groups:
+    ids, suricata, crapi, crapi_dos, crapi_contact_mechanic_post, crapi_dos_high
+rule.id:
+    100123
+rule.frequency:
+    40
+location:
+    D:\suricata\log\eve.json
+decoder.name:
+    json
+id:
+    1795722882.325462
+full_log:
+    {"timestamp":"2026-11-26T16:54:40.780861-0300","flow_id":222562275904412,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":41226,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}}
+timestamp:
+    Nov 26, 2026 @ 16:54:42.641
+_index:
+    wazuh-alerts-4.x-2026.11.26
+
+Expanded document
+View surrounding documents
+View single document
+Table
+JSON
+	
+_index
+	wazuh-alerts-4.x-2026.11.26
+	
+agent.id
+	001
+	
+agent.ip
+	192.168.1.5
+	
+agent.name
+	DESKTOP-TADE2MI
+	
+data.dest_ip
+	192.168.1.5
+	
+data.dest_port
+	8888
+	
+data.event_type
+	http
+	
+data.flow_id
+	222562275904412.000000
+	
+data.http.hostname
+	192.168.1.5
+	
+data.http.http_content_type
+	application/json
+	
+data.http.http_method
+	POST
+	
+data.http.http_port
+	8888
+	
+data.http.http_refer
+	http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70
+	
+data.http.http_user_agent
+	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+	
+data.http.length
+	172
+	
+data.http.protocol
+	HTTP/1.1
+	
+data.http.status
+	200
+	
+data.http.url
+	/workshop/api/merchant/contact_mechanic
+	
+data.in_iface
+	\Device\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}
+	
+data.ip_v
+	4
+	
+data.pkt_src
+	wire/pcap
+	
+data.proto
+	TCP
+	
+data.src_ip
+	192.168.1.12
+	
+data.src_port
+	41226
+	
+data.timestamp
+	Nov 26, 2026 @ 16:54:40.780
+	
+data.tx_id
+	0
+	
+decoder.name
+	json
+	
+full_log
+	
+{"timestamp":"2026-11-26T16:54:40.780861-0300","flow_id":222562275904412,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":41226,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}}
+	
+id
+	1795722882.325462
+	
+input.type
+	log
+	
+location
+	D:\suricata\log\eve.json
+	
+manager.name
+	ip-172-31-18-54
+	
+previous_output
+	
+{"timestamp":"2026-11-26T16:54:40.095655-0300","flow_id":76604023489310,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":41216,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}}
+{"timestamp":"2026-11-26T16:54:39.486623-0300","flow_id":2056193149594187,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":55914,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}}
+{"timestamp":"2026-11-26T16:54:38.870471-0300","flow_id":1701289735472192,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":55910,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}}
+{"timestamp":"2026-11-26T16:54:37.774703-0300","flow_id":1.59151399459875e+15,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":55896,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}}
+{"timestamp":"2026-11-26T16:54:36.986633-0300","flow_id":1296972963341848,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":55888,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}}
+{"timestamp":"2026-11-26T16:54:36.389718-0300","flow_id":1316286247054939,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":55872,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}}
+{"timestamp":"2026-11-26T16:54:35.690828-0300","flow_id":917755337465578,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":55870,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}}
+{"timestamp":"2026-11-26T16:54:34.798872-0300","flow_id":681144033158369,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":55858,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}}
+{"timestamp":"2026-11-26T16:54:34.093890-0300","flow_id":574994351869633,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":55850,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}}
+{"timestamp":"2026-11-26T16:54:33.393848-0300","flow_id":486713449631578,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":55834,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}}
+{"timestamp":"2026-11-26T16:54:32.693759-0300","flow_id":86356843248565,"in_iface":"\\Device\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}","event_type":"http","src_ip":"192.168.1.12","src_port":55832,"dest_ip":"192.168.1.5","dest_port":8888,"proto":"TCP","ip_v":4,"pkt_src":"wire/pcap","tx_id":0,"http":{"hostname":"192.168.1.5","http_port":8888,"url":"/workshop/api/merchant/contact_mechanic","http_user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36","http_content_type":"application/json","http_refer":"http://192.168.1.5:8888/contact-mechanic?VIN=950641851C8707G70","http_method":"POST","protocol":"HTTP/1.1","status":200,"length":172}}
+	
+rule.description
+	crAPI: possivel DoS High. Pelo menos 40 POSTs para contact_mechanic em 60 segundos, de 192.168.1.12 para 192.168.1.5.
+	
+rule.firedtimes
+	1
+	
+rule.frequency
+	40
+	
+rule.groups
+	ids, suricata, crapi, crapi_dos, crapi_contact_mechanic_post, crapi_dos_high
+	
+rule.id
+	100123
+	
+rule.level
+	12
+	
+rule.mail
+	true
+	
+timestamp
+	Nov 26, 2026 @ 16:54:42.641

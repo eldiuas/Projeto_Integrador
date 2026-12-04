@@ -1,0 +1,5 @@
+# Saídas contínuas da execução local. Evidências selecionadas ficam em docs/evidencias/.
+/logs/
+*.tmp
+.DS_Store
+Thumbs.db

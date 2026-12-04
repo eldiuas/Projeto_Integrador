@@ -1,0 +1,4 @@
+9d605f2ef6bdf426f22d90d145febaec0b8198e19eddf843baf77126816655ef  02-suricata-relatorios.png
+f9d35904f4816be0b5ce6d77bfd3fa31250e88acd99fbdfdfc5ff068b5d8d8ce  03-suricata-recorte.png
+2b33c04379a60a0d25c47a3cd757d76848d9b66bbc94187524fc05500473d704  04-wazuh-correlacao.png
+35f069015b54e3e06076952bdc3ff992b96047c011daffd5952ae6a33f8c1857  05-wazuh-regra-medium.png

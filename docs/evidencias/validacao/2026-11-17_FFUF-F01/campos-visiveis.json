@@ -1,0 +1,145 @@
+{
+  "provenance": {
+    "type": "transcricao_de_capturas",
+    "not_original_export": true,
+    "sources": [
+      "02-suricata-relatorios.png",
+      "03-suricata-recorte.png",
+      "04-wazuh-correlacao.png",
+      "05-wazuh-regra-medium.png"
+    ],
+    "note": "Prints fornecidos como teste ffuf; o EVE de 16:18 não é a janela do alerta de 16:21. A atribuição do alerta ao ffuf é informada pelo executor. As capturas mostram janelas distintas.",
+    "local_sources": [
+      "01-ffuf-execucao.jpg"
+    ]
+  },
+  "tool": {
+    "name": "ffuf",
+    "version": "2.1.0-dev",
+    "method": "GET",
+    "url": "http://192.168.1.5:8888/workshop/api/mechanic/mechanic_report?report_id=FUZZ",
+    "wordlist": "ids.txt",
+    "threads": 1,
+    "configured_rate": 2,
+    "matcher": "all",
+    "output_file": "ffuf-relatorios.json",
+    "completed": 20,
+    "total": 20,
+    "errors": 0,
+    "displayed_duration_seconds": 11,
+    "displayed_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "displayed_status": 200,
+    "clock_timestamp": null,
+    "authorization": "Omitida desta transcrição. O print original contém token visível."
+  },
+  "suricata_excerpt": {
+    "date": "2026-11-17",
+    "first_complete_timestamp": "2026-11-17T16:18:21.467476-0300",
+    "last_complete_timestamp": "2026-11-17T16:18:27.919712-0300",
+    "first_partial_id": 6,
+    "complete_ids_visible": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "flow_id": "508891641991958",
+    "src_ip": "192.168.1.12",
+    "src_port": 34938,
+    "dest_ip": "192.168.1.5",
+    "dest_port": 8888,
+    "event_type": "http",
+    "http_method": "GET",
+    "http_user_agent": "Fuzz Faster U Fool v2.1.0-dev",
+    "status": 200,
+    "overlap_note": "O segundo print contém eventos já presentes no primeiro."
+  },
+  "correlator_event_transcribed": {
+    "timestamp": "2026-11-17T19:21:02.8514040+00:00",
+    "event_kind": "crapi_report_correlation",
+    "integration": "crapi_report_correlator",
+    "schema_version": 1,
+    "detection": "sequential_ids",
+    "src_ip": "192.168.1.12",
+    "dest_ip": "192.168.1.5",
+    "dest_port": 8888,
+    "window_seconds": 60,
+    "threshold": 5,
+    "distinct_count": 5,
+    "request_count": 5,
+    "report_ids": "1,2,3,4,5",
+    "first_seen": "2026-11-17T19:21:00.3935940+00:00",
+    "last_seen": "2026-11-17T19:21:02.8514040+00:00",
+    "current_report_id": "5",
+    "current_url": "/workshop/api/mechanic/mechanic_report?report_id=5",
+    "current_http_status": 200,
+    "sequence_ids": "1,2,3,4,5"
+  },
+  "wazuh": {
+    "id": "1794943265.183688",
+    "index": "wazuh-alerts-4.x-2026.11.17",
+    "timestamp_display": "2026-11-17 16:21:05.412",
+    "display_timezone": "UTC-03",
+    "agent": {
+      "id": "001",
+      "name": "DESKTOP-TADE2MI",
+      "ip": "192.168.1.5"
+    },
+    "manager": "ip-172-31-18-54",
+    "decoder": "json",
+    "location": "D:\\projetoIntegrador\\logs\\crapi-report-correlations.jsonl",
+    "rule": {
+      "id": "100112",
+      "level": 7,
+      "label": "Medium",
+      "firedtimes": 1,
+      "mail": false,
+      "description": "crAPI: possivel enumeracao sequencial de relatorios. IP 192.168.1.12 consultou cinco IDs incrementando +1 em 60 segundos. Sequencia: 1,2,3,4,5.",
+      "groups": [
+        "crapi",
+        "crapi_reports",
+        "crapi_report_enumeration",
+        "crapi_report_sequence",
+        "crapi_bola_suspected"
+      ]
+    }
+  },
+  "version_note": "Nível atual 7; alerta histórico de 04/11 preservado com nível 5.",
+  "remaining": [
+    "EVE da janela 16:21 para associação direta ao ffuf",
+    "exportação JSON original do ffuf e do Wazuh",
+    "propriedade dos objetos",
+    "controle legítimo"
+  ]
+}

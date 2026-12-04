@@ -1,0 +1,32 @@
+<group name="crapi,crapi_reports,">
+
+  <!-- Derived JSON produced by the external correlator, not a raw EVE event. -->
+  <rule id="100110" level="0">
+    <decoded_as>json</decoded_as>
+    <field name="integration" type="pcre2">^crapi_report_correlator$</field>
+    <field name="event_kind" type="pcre2">^crapi_report_correlation$</field>
+    <field name="schema_version" type="pcre2">^2$</field>
+    <field name="token_sha256" type="pcre2">^[0-9a-f]{64}$</field>
+    <field name="threshold" type="pcre2">^5$</field>
+    <field name="window_seconds" type="pcre2">^60$</field>
+    <description>crAPI: correlacao externa de consultas a relatorios.</description>
+  </rule>
+
+  <rule id="100111" level="7">
+    <if_sid>100110</if_sid>
+    <field name="detection" type="pcre2">^distinct_ids$</field>
+    <field name="distinct_count" type="pcre2">^(?:[5-9]|[1-9][0-9]+)$</field>
+    <description>crAPI: possivel enumeracao de relatorios. Credencial $(token_sha256) (origem atual $(src_ip)) consultou $(distinct_count) IDs distintos em 60 segundos. Amostra: $(report_ids).</description>
+    <group>crapi_report_enumeration,crapi_bola_suspected,</group>
+  </rule>
+
+  <!-- High: cinco IDs consecutivos pela mesma credencial. -->
+  <rule id="100112" level="12">
+    <if_sid>100110</if_sid>
+    <field name="detection" type="pcre2">^sequential_ids$</field>
+    <field name="distinct_count" type="pcre2">^(?:[5-9]|[1-9][0-9]+)$</field>
+    <description>crAPI: possivel enumeracao sequencial de relatorios. Credencial $(token_sha256) (origem atual $(src_ip)) consultou cinco IDs em incrementos de +1 dentro de 60 segundos. Sequencia: $(sequence_ids).</description>
+    <group>crapi_report_enumeration,crapi_report_sequence,crapi_bola_suspected,</group>
+  </rule>
+
+</group>

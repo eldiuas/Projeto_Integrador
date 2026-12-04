@@ -1,0 +1,18 @@
+<!-- Candidate Manager rules derived from the documented behavior of 100100/100101. -->
+<group name="crapi,crapi_vehicle,">
+  <rule id="100102" level="1">
+    <decoded_as>json</decoded_as>
+    <field name="event_kind" type="pcre2">^crapi_vehicle_token$</field>
+    <field name="token_sha256" type="pcre2">^[a-f0-9]{64}$</field>
+    <field name="vehicle_id" type="pcre2">^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$</field>
+    <description>crAPI: consulta autenticada de localização de veículo.</description>
+  </rule>
+  <rule id="100103" level="3" frequency="2" timeframe="180">
+    <if_sid>100102</if_sid>
+    <if_matched_sid>100102</if_matched_sid>
+    <same_field>token_sha256</same_field>
+    <different_field>vehicle_id</different_field>
+    <description>crAPI: possível BOLA. Mesma credencial em dois veículos distintos em até 180 s. Veículo atual $(vehicle_id), origem atual $(src_ip).</description>
+    <group>crapi_bola_suspected,</group>
+  </rule>
+</group>

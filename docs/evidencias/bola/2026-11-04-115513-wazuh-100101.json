@@ -1,0 +1,52 @@
+{
+  "_index": "wazuh-alerts-4.x-2026.11.04",
+  "id": "1793804113.6475714",
+  "timestamp": "2026-11-04T11:55:13.480-03:00",
+  "agent": {
+    "id": "001",
+    "name": "DESKTOP-TADE2MI",
+    "ip": "192.168.1.5"
+  },
+  "manager": {
+    "name": "ip-172-31-18-54"
+  },
+  "rule": {
+    "id": "100101",
+    "level": 3,
+    "frequency": 2,
+    "firedtimes": 2,
+    "mail": false,
+    "description": "crAPI: possível BOLA ou enumeração de veículos. IP 192.168.1.11 consultou localizações de veículos diferentes em 60 segundos. Consulta atual: /identity/api/v2/vehicle/a56b7bd3-7ff5-4697-baf1-82403022680a/location",
+    "groups": [
+      "ids",
+      "suricata",
+      "crapi",
+      "crapi_bola_suspected"
+    ]
+  },
+  "location": "D:\\suricata\\log\\eve.json",
+  "decoder": {
+    "name": "json"
+  },
+  "data": {
+    "timestamp": "2026-11-04T11:55:11.788035-03:00",
+    "event_type": "http",
+    "src_ip": "192.168.1.11",
+    "src_port": 36584,
+    "dest_ip": "192.168.1.5",
+    "dest_port": 8888,
+    "http": {
+      "hostname": "192.168.1.5",
+      "http_port": 8888,
+      "url": "/identity/api/v2/vehicle/a56b7bd3-7ff5-4697-baf1-82403022680a/location",
+      "http_user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0",
+      "http_content_type": "application/json",
+      "http_refer": "http://192.168.1.5:8888/dashboard",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 200,
+      "length": 185
+    }
+  },
+  "full_log": "{\"timestamp\":\"2026-11-04T11:55:11.788035-0300\",\"flow_id\":2084464668232963,\"in_iface\":\"\\\\Device\\\\NPF_{D5BFAFF5-B394-4585-B73F-67ECC5EED6EB}\",\"event_type\":\"http\",\"src_ip\":\"192.168.1.11\",\"src_port\":36584,\"dest_ip\":\"192.168.1.5\",\"dest_port\":8888,\"proto\":\"TCP\",\"ip_v\":4,\"pkt_src\":\"wire/pcap\",\"tx_id\":0,\"http\":{\"hostname\":\"192.168.1.5\",\"http_port\":8888,\"url\":\"/identity/api/v2/vehicle/a56b7bd3-7ff5-4697-baf1-82403022680a/location\",\"http_user_agent\":\"Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0\",\"http_content_type\":\"application/json\",\"http_refer\":\"http://192.168.1.5:8888/dashboard\",\"http_method\":\"GET\",\"protocol\":\"HTTP/1.1\",\"status\":200,\"length\":185}}"
+}

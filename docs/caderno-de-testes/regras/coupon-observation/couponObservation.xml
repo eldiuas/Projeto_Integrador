@@ -1,0 +1,59 @@
+<!-- Replace the existing coupon observation rule 100130; do not install it twice. -->
+<group name="ids,suricata,crapi,">
+  <rule id="100130" level="0">
+    <if_sid>86601</if_sid>
+    <field name="alert.signature_id" type="pcre2">^(?:1000010|1000011)$</field>
+    <description>crAPI: coleta do corpo HTTP de cupom para analise; sem classificacao de ameaca.</description>
+    <group>crapi_coupon_observation,</group>
+  </rule>
+
+  <!-- SQLi: a=Aspas simples; b=Separador de comandos; c=Comentario SQL; d=Sintaxe SQL ou funcao de banco; e=Comparacao numerica ou booleana. -->
+  <!-- PCRE2 subroutines test distinct categories within this single request. -->
+  <rule id="100131" level="7">
+    <if_sid>100130</if_sid>
+    <field name="alert.signature_id" type="pcre2">^1000011$</field>
+    <field name="http.http_method" type="pcre2">^POST$</field>
+    <field name="dest_port" type="pcre2">^8888$</field>
+    <field name="http.url" type="pcre2">^/workshop/api/shop/apply_coupon(?:\?[^#]*)?$</field>
+    <field name="http.http_request_body_printable" type="pcre2">(?is)(?(DEFINE)((?=(?:[^"\\]|\\.)*?(?:(?:'|\\u0027))(?:[^"\\]|\\.)*?"))((?=(?:[^"\\]|\\.)*?(?:(?:;|\\u003b))(?:[^"\\]|\\.)*?"))((?=(?:[^"\\]|\\.)*?(?:(?:--|/\*|\*/))(?:[^"\\]|\\.)*?"))((?=(?:[^"\\]|\\.)*?(?:\b(?:select\s+|union\s+(?:all\s+)?select\b|insert\s+into\b|update\s+\w+\s+set\b|delete\s+from\b|drop\s+(?:table|database)\b|(?:version|pg_sleep|sleep|benchmark|current_database|database|user)\s*\())(?:[^"\\]|\\.)*?"))((?=(?:[^"\\]|\\.)*?(?:(?:\b\d+\s*(?:=|!=|\x3c\x3e|\x3c=|\x3e=|\x3c|\x3e)\s*\d+\b|\b(?:or|and)\s+'[^']*'\s*=\s*'[^']*'))(?:[^"\\]|\\.)*?")))\A.*?(?:\A|[^\\])"coupon_code"\s*:\s*"(?:(?1)|(?2)|(?3)|(?4)|(?5))</field>
+    <description>crAPI: possivel SQLi Medium. Uma categoria de indicios no body. Origem $(src_ip), endpoint $(http.url). Nao confirma exploracao.</description>
+    <group>crapi_injection,crapi_sqli,crapi_injection_medium,</group>
+  </rule>
+  <rule id="100132" level="12">
+    <if_sid>100131</if_sid>
+    <field name="http.http_request_body_printable" type="pcre2">(?is)(?(DEFINE)((?=(?:[^"\\]|\\.)*?(?:(?:'|\\u0027))(?:[^"\\]|\\.)*?"))((?=(?:[^"\\]|\\.)*?(?:(?:;|\\u003b))(?:[^"\\]|\\.)*?"))((?=(?:[^"\\]|\\.)*?(?:(?:--|/\*|\*/))(?:[^"\\]|\\.)*?"))((?=(?:[^"\\]|\\.)*?(?:\b(?:select\s+|union\s+(?:all\s+)?select\b|insert\s+into\b|update\s+\w+\s+set\b|delete\s+from\b|drop\s+(?:table|database)\b|(?:version|pg_sleep|sleep|benchmark|current_database|database|user)\s*\())(?:[^"\\]|\\.)*?"))((?=(?:[^"\\]|\\.)*?(?:(?:\b\d+\s*(?:=|!=|\x3c\x3e|\x3c=|\x3e=|\x3c|\x3e)\s*\d+\b|\b(?:or|and)\s+'[^']*'\s*=\s*'[^']*'))(?:[^"\\]|\\.)*?")))\A.*?(?:\A|[^\\])"coupon_code"\s*:\s*"(?:(?1)(?2)|(?1)(?3)|(?1)(?4)|(?1)(?5)|(?2)(?3)|(?2)(?4)|(?2)(?5)|(?3)(?4)|(?3)(?5)|(?4)(?5))</field>
+    <description>crAPI: possivel SQLi High. Duas categorias de indicios no body. Origem $(src_ip), endpoint $(http.url). Nao confirma exploracao.</description>
+    <group>crapi_injection,crapi_sqli,crapi_injection_high,</group>
+  </rule>
+  <rule id="100133" level="15">
+    <if_sid>100132</if_sid>
+    <field name="http.http_request_body_printable" type="pcre2">(?is)(?(DEFINE)((?=(?:[^"\\]|\\.)*?(?:(?:'|\\u0027))(?:[^"\\]|\\.)*?"))((?=(?:[^"\\]|\\.)*?(?:(?:;|\\u003b))(?:[^"\\]|\\.)*?"))((?=(?:[^"\\]|\\.)*?(?:(?:--|/\*|\*/))(?:[^"\\]|\\.)*?"))((?=(?:[^"\\]|\\.)*?(?:\b(?:select\s+|union\s+(?:all\s+)?select\b|insert\s+into\b|update\s+\w+\s+set\b|delete\s+from\b|drop\s+(?:table|database)\b|(?:version|pg_sleep|sleep|benchmark|current_database|database|user)\s*\())(?:[^"\\]|\\.)*?"))((?=(?:[^"\\]|\\.)*?(?:(?:\b\d+\s*(?:=|!=|\x3c\x3e|\x3c=|\x3e=|\x3c|\x3e)\s*\d+\b|\b(?:or|and)\s+'[^']*'\s*=\s*'[^']*'))(?:[^"\\]|\\.)*?")))\A.*?(?:\A|[^\\])"coupon_code"\s*:\s*"(?:(?1)(?2)(?3)|(?1)(?2)(?4)|(?1)(?2)(?5)|(?1)(?3)(?4)|(?1)(?3)(?5)|(?1)(?4)(?5)|(?2)(?3)(?4)|(?2)(?3)(?5)|(?2)(?4)(?5)|(?3)(?4)(?5))</field>
+    <description>crAPI: possivel SQLi Critical. Tres ou mais categorias de indicios no body. Origem $(src_ip), endpoint $(http.url). Nao confirma exploracao.</description>
+    <group>crapi_injection,crapi_sqli,crapi_injection_critical,</group>
+  </rule>
+
+  <!-- NoSQLi: a=Operadores de comparacao; b=Operadores logicos; c=Operador de expressao regular; d=Expressoes ou JavaScript; e=Operadores de selecao e arrays. -->
+  <!-- PCRE2 subroutines test distinct categories within this single request. -->
+  <rule id="100134" level="7">
+    <if_sid>100130</if_sid>
+    <field name="alert.signature_id" type="pcre2">^1000010$</field>
+    <field name="http.http_method" type="pcre2">^POST$</field>
+    <field name="dest_port" type="pcre2">^8888$</field>
+    <field name="http.url" type="pcre2">^/community/api/v2/coupon/validate-coupon(?:\?[^#]*)?$</field>
+    <field name="http.http_request_body_printable" type="pcre2">(?is)(?(DEFINE)((?=.*?(?:(?:\A|[^\\])"\$(?:eq|ne|gt|gte|lt|lte)"\s*:)))((?=.*?(?:(?:\A|[^\\])"\$(?:or|and|nor|not)"\s*:)))((?=.*?(?:(?:\A|[^\\])"\$regex"\s*:)))((?=.*?(?:(?:\A|[^\\])"\$(?:where|expr|function|accumulator)"\s*:)))((?=.*?(?:(?:\A|[^\\])"\$(?:in|nin|exists|type|all|elemMatch|size|mod)"\s*:))))\A(?:(?1)|(?2)|(?3)|(?4)|(?5))</field>
+    <description>crAPI: possivel NoSQLi Medium. Uma categoria de indicios no body. Origem $(src_ip), endpoint $(http.url). Nao confirma exploracao.</description>
+    <group>crapi_injection,crapi_nosqli,crapi_injection_medium,</group>
+  </rule>
+  <rule id="100135" level="12">
+    <if_sid>100134</if_sid>
+    <field name="http.http_request_body_printable" type="pcre2">(?is)(?(DEFINE)((?=.*?(?:(?:\A|[^\\])"\$(?:eq|ne|gt|gte|lt|lte)"\s*:)))((?=.*?(?:(?:\A|[^\\])"\$(?:or|and|nor|not)"\s*:)))((?=.*?(?:(?:\A|[^\\])"\$regex"\s*:)))((?=.*?(?:(?:\A|[^\\])"\$(?:where|expr|function|accumulator)"\s*:)))((?=.*?(?:(?:\A|[^\\])"\$(?:in|nin|exists|type|all|elemMatch|size|mod)"\s*:))))\A(?:(?1)(?2)|(?1)(?3)|(?1)(?4)|(?1)(?5)|(?2)(?3)|(?2)(?4)|(?2)(?5)|(?3)(?4)|(?3)(?5)|(?4)(?5))</field>
+    <description>crAPI: possivel NoSQLi High. Duas categorias de indicios no body. Origem $(src_ip), endpoint $(http.url). Nao confirma exploracao.</description>
+    <group>crapi_injection,crapi_nosqli,crapi_injection_high,</group>
+  </rule>
+  <rule id="100136" level="15">
+    <if_sid>100135</if_sid>
+    <field name="http.http_request_body_printable" type="pcre2">(?is)(?(DEFINE)((?=.*?(?:(?:\A|[^\\])"\$(?:eq|ne|gt|gte|lt|lte)"\s*:)))((?=.*?(?:(?:\A|[^\\])"\$(?:or|and|nor|not)"\s*:)))((?=.*?(?:(?:\A|[^\\])"\$regex"\s*:)))((?=.*?(?:(?:\A|[^\\])"\$(?:where|expr|function|accumulator)"\s*:)))((?=.*?(?:(?:\A|[^\\])"\$(?:in|nin|exists|type|all|elemMatch|size|mod)"\s*:))))\A(?:(?1)(?2)(?3)|(?1)(?2)(?4)|(?1)(?2)(?5)|(?1)(?3)(?4)|(?1)(?3)(?5)|(?1)(?4)(?5)|(?2)(?3)(?4)|(?2)(?3)(?5)|(?2)(?4)(?5)|(?3)(?4)(?5))</field>
+    <description>crAPI: possivel NoSQLi Critical. Tres ou mais categorias de indicios no body. Origem $(src_ip), endpoint $(http.url). Nao confirma exploracao.</description>
+    <group>crapi_injection,crapi_nosqli,crapi_injection_critical,</group>
+  </rule>
+</group>

@@ -1,0 +1,37 @@
+{
+  "provenance": "Imagens fornecidas pelo executor. As imagens incluídas foram copiadas sem edição. Os arquivos listados como originais locais são representados na PoC por uma síntese.",
+  "files": [
+    {
+      "original_attachment": "codex-clipboard-12e68168-6483-486c-8a1f-4ed910e52a56.png",
+      "file": "02-suricata-relatorios.png",
+      "sha256": "9d605f2ef6bdf426f22d90d145febaec0b8198e19eddf843baf77126816655ef",
+      "modified": false
+    },
+    {
+      "original_attachment": "codex-clipboard-e892b81b-aba7-4b82-b3d3-4f42fbf5b3d4.png",
+      "file": "03-suricata-recorte.png",
+      "sha256": "f9d35904f4816be0b5ce6d77bfd3fa31250e88acd99fbdfdfc5ff068b5d8d8ce",
+      "modified": false
+    },
+    {
+      "original_attachment": "codex-clipboard-e442c31e-05f4-4872-804a-2d3c9a7e1195.png",
+      "file": "04-wazuh-correlacao.png",
+      "sha256": "2b33c04379a60a0d25c47a3cd757d76848d9b66bbc94187524fc05500473d704",
+      "modified": false
+    },
+    {
+      "original_attachment": "codex-clipboard-0218fb99-919a-4ebd-b5e6-28cb3fbe05d0.png",
+      "file": "05-wazuh-regra-medium.png",
+      "sha256": "35f069015b54e3e06076952bdc3ff992b96047c011daffd5952ae6a33f8c1857",
+      "modified": false
+    }
+  ],
+  "local_originals": [
+    {
+      "original_attachment": "codex-clipboard-d5c5763d-5f09-4cc8-afcf-485b7cd540b9.jpg",
+      "file": "01-ffuf-execucao.jpg",
+      "sha256": "8d553983cdab89735940c5380dc1a4f6ef81a170b6e1251ee3d9bcd6b4938eac",
+      "modified": false
+    }
+  ]
+}
