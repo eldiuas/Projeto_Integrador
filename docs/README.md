@@ -14,6 +14,42 @@
 | Instalar o laboratório pela primeira vez | [Instalação e configuração](laboratorio/INSTALACAO.md) |
 | Iniciar o laboratório | [Guia de inicialização](laboratorio/INICIALIZACAO.md) |
 
+## Mapa dos diretórios
+
+Os caminhos abaixo partem de `docs/`. A pasta `scripts/` fica na raiz do projeto.
+
+| Pasta | O que você encontra |
+| --- | --- |
+| [laboratorio/](laboratorio/) | Guias de instalação, inicialização, arquitetura e coleta no laboratório. |
+| [laboratorio/configuracoes/](laboratorio/configuracoes/) | Arquivos de configuração usados pelo Docker, pelo Suricata e pelo agente Wazuh. |
+| [caderno-de-testes/](caderno-de-testes/) | Descrição dos ensaios de BOLA, DoS e injeção nos cupons. |
+| [caderno-de-testes/regras/](caderno-de-testes/regras/) | Assinaturas do Suricata e regras de classificação e correlação do Wazuh usadas nos ensaios. |
+| [caderno-de-testes/regras/vehicle-token/](caderno-de-testes/regras/vehicle-token/) | Scripts Lua que associam a credencial ao veículo ou relatório consultado e arquivos para configurar a coleta. |
+| [caderno-de-testes/regras/coupon-observation/](caderno-de-testes/regras/coupon-observation/) | Observação das duas rotas de cupom e classificação dos indícios de SQL e NoSQL Injection. |
+| [evidencias/](evidencias/) | Índice das capturas e registros originais, organizados por cenário. |
+| [evidencias/bola/](evidencias/bola/) | Eventos e capturas das consultas a veículos e relatórios. |
+| [evidencias/bola/relatorios/](evidencias/bola/relatorios/) | Registros do correlator, do Suricata e dos alertas de enumeração no Wazuh. |
+| [evidencias/dos/](evidencias/dos/) | Registros dos pedidos repetidos de contato com o mecânico. |
+| [evidencias/injecao-cupons/](evidencias/injecao-cupons/) | Capturas das requisições de cupom, das respostas HTTP e dos alertas. |
+| [evidencias/wazuh/](evidencias/wazuh/) | Capturas do painel Threat Hunting e das consultas salvas. |
+| [evidencias/validacao/](evidencias/validacao/) | Registros das rodadas com ferramentas, separados por ensaio. |
+| [evidencias/validacao/2026-11-17_FFUF-F01/](evidencias/validacao/2026-11-17_FFUF-F01/) | Rodada com ffuf nos relatórios de mecânicos, com capturas e campos observados. |
+| [evidencias/validacao/2026-11-17_SQL-F01/](evidencias/validacao/2026-11-17_SQL-F01/) | Rodada de SQL Injection com SQLmap e registro da regra crítica no Wazuh. |
+| [mitigacoes/](mitigacoes/) | Implementação e resultados dos controles aplicados no laboratório. |
+| [mitigacoes/bola/](mitigacoes/bola/) | Resposta ativa por token nas rotas de veículos e relatórios, com as linhas do tempo dos bloqueios. |
+| [mitigacoes/bola/openresty/](mitigacoes/bola/openresty/) | Configuração do proxy e filtro Lua que consulta a restrição da credencial. |
+| [mitigacoes/bola/evidencias/](mitigacoes/bola/evidencias/) | Registros que permitem relacionar o alerta, a instalação da restrição e a consulta seguinte. |
+| [mitigacoes/dos/](mitigacoes/dos/) | Configuração da resposta ativa e bloqueio temporário de IP pelo firewall do Windows. |
+| [mitigacoes/dos/evidencias/](mitigacoes/dos/evidencias/) | Registros de instalação e remoção dos bloqueios usados para medir o tempo de resposta. |
+| [mitigacoes/sql/](mitigacoes/sql/) | Filtros e resultados de mitigação das injeções SQL e NoSQL nas rotas de cupom. |
+| [mitigacoes/sql/openresty/](mitigacoes/sql/openresty/) | Código executado pelo proxy para inspecionar as requisições de cupom. |
+| [mitigacoes/sql/evidencias/](mitigacoes/sql/evidencias/) | Respostas do proxy para as entradas suspeitas e registros de uso regular. |
+| [validacao/](validacao/) | Análise dos testes com ferramentas, dos ajustes de detecção e dos controles implementados. |
+| [relatorios/](relatorios/) | Relatório técnico, relatório executivo com indicadores e recomendações para produção. |
+| [operacao/](operacao/) | Playbook de resposta que reúne orientações para a operação. |
+| [historico/](historico/) | Versão anterior do plano de detecção, preservada para consulta. |
+| [scripts/](../scripts/) | Correlator em PowerShell e documentação do processamento dos IDs de relatórios. |
+
 ## Testes, detecções e resultados por cenário
 
 | Cenário | O que foi testado | Como foi detectado | Resultado documentado |
@@ -35,5 +71,5 @@
 
 ## Entregas acadêmicas e histórico
 
-- [Relatório da Unidade 2 em PDF](../Projeto-Integrador-Unidade-2.pdf) · [Relatório da Unidade 3 em PDF](../Projeto-Integrador-Unidade-3.pdf)
+- [Relatório da Unidade 2 em PDF](../Projeto-Integrador-Unidade-2.pdf) · [Relatório da Unidade 3 em PDF](../Projeto-Integrador-Unidade-3.pdf) · [Entrega final da Unidade 4 em PDF](../Projeto-Integrador-Unidade-4.pdf)
 - [Plano de detecção registrado até 09/11/2026](historico/PLANO-DETECCAO-ATE-2026-11-09.md) · [Registro de encerramento](../ENCERRAMENTO.txt)

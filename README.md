@@ -4,7 +4,7 @@ O crAPI é uma aplicação da OWASP com falhas intencionais. Escolhi cinco de se
 
 **Índice** · [Laboratório](#laboratório) · [Detecção por cenário](#detecção-por-cenário) · [Painel operacional](#painel-operacional) · [Resultados](#resultados) · [Recomendações e relatórios](#recomendações-e-relatórios)
 
-**Índice Geral** . [Índice completo do projeto](docs/README.md)
+**Navegação no repositório** · [Índice por assunto](docs/README.md) · [Mapa das pastas e do que há em cada uma](docs/README.md#mapa-dos-diretórios) · [Testes, regras e resultados por cenário](docs/README.md#testes-detecções-e-resultados-por-cenário)
 
 ## Laboratório
 
@@ -20,6 +20,8 @@ Uma consulta a um veículo, um contato com o mecânico e a validação de um cup
 
 ### BOLA em veículos e relatórios de mecânicos
 
+[Caderno de testes de BOLA](docs/caderno-de-testes/BOLA.md)
+
 **Localização de veículos · desafio 1.** A API devolveu a localização de dois veículos consultados com a mesma credencial. Um script Lua no Suricata extrai o UUID da URL e calcula o hash SHA-256 do token. A regra `100103` do Wazuh identifica o mesmo hash em consultas a dois UUIDs distintos em até 180 segundos. Após o alerta, o agente registra a restrição por dez minutos e o OpenResty a aplica à credencial na rota de localização. No ensaio, as duas primeiras consultas receberam HTTP 200 e a primeira consulta registrada após a instalação do bloqueio recebeu **HTTP 403**. [Regra de veículos](docs/caderno-de-testes/regras/vehicle-token/vehicle-token-rules.xml) · [Linha do tempo da contenção](docs/mitigacoes/bola/README.md#ensaio-de-28112026)
 
 A escolha do token resolve um falso positivo concreto. Duas pessoas na mesma residência podem consultar seus próprios veículos quase ao mesmo tempo. Agrupar pelo IP juntava essas leituras. Com tokens distintos, cada consulta fica no grupo de sua credencial e esse par, por si só, deixa de disparar o alerta. É um ganho de precisão que decorre da regra. A avaliação desse ajuste é qualitativa. [Ajuste da detecção](docs/validacao/CORRECOES-MINIMAS.md#ajustes-e-melhorias-de-detecção)
@@ -28,9 +30,13 @@ A escolha do token resolve um falso positivo concreto. Duas pessoas na mesma res
 
 ### DoS no contato com o mecânico
 
+[Caderno de testes de DoS](docs/caderno-de-testes/DOS.md)
+
 **Desafio 6.** Antes da contenção, a API aceitou **42 pedidos de contato em 27,440 s** de uma única origem. Cada POST tinha formato válido. Para detectar o abuso, o Wazuh conta pedidos da mesma origem para o mesmo destino e rota em uma janela de 60 segundos. As regras `100121`, `100122` e `100123` sinalizam os limiares de 10, 20 e 40 pedidos. Ao atingir 40, o Manager aciona o agente Wazuh, que bloqueia o IP de origem na porta do crAPI pelo firewall do Windows por dez minutos. O agente registrou a instalação e a remoção nas duas rodadas com a defesa ativa. [Regras de volume](docs/caderno-de-testes/regras/contactMechanicDos.xml) · [Medições e registros do firewall](docs/mitigacoes/dos/README.md)
 
 ### NoSQL Injection e SQL Injection nos cupons
+
+[Caderno de testes de injeções nos cupons](docs/caderno-de-testes/INJECAO-CUPONS.md)
 
 As duas operações são POSTs de cupom, mas chegam a serviços diferentes. Configurei as assinaturas de observação 1000010 (validação) e 1000011 (aplicação) no Suricata para registrar o corpo HTTP nas rotas de interesse. O Wazuh classifica os indícios conforme a rota. Em paralelo, o OpenResty aplica o filtro correspondente antes de encaminhar a requisição ao serviço. Assim, o cliente pode receber a recusa e a mesma transação continuar visível para investigação. [Assinaturas e regras de classificação](docs/caderno-de-testes/regras/coupon-observation/README.md)
 
@@ -45,13 +51,19 @@ No **Threat Hunting**, usei o dashboard nativo do Wazuh e configurei **cinco con
 
 ## Resultados
 
-| Indicador | Antes | Com a defesa ativa |
-| --- | --- | --- |
-| Rodadas de DoS com instalação automática de bloqueio | 0 de 1 | **2 de 2** |
-| Tempo do alerta de DoS até a instalação no firewall | Sem bloqueio automático | **744,7 ms** em média nas duas rodadas |
-| Rotas de cupom que recusaram a entrada suspeita com HTTP 403 | 0 de 2 | **2 de 2**, com um caso por rota |
+Nos dois casos de BOLA, a defesa precisou observar mais de uma consulta para reconhecer o abuso. A sequência das respostas mostra em que momento a restrição por token passou a valer.
 
-Os indicadores de DoS medem a reação a uma origem, e os de cupons medem o comportamento das duas rotas testadas. Em BOLA, o resultado mais informativo é a sequência de eventos por credencial. Os registros preservam os horários, os IDs de regra e as respostas HTTP para que cada conclusão possa ser conferida. [Painel executivo com os cinco indicadores](docs/relatorios/EXECUTIVO.md#painel-executivo) · [Índice das evidências](docs/evidencias/README.md)
+| Cenário | O que a API permitiu | O que mudou com a defesa |
+| --- | --- | --- |
+| [BOLA na localização de veículos](docs/mitigacoes/bola/README.md#ensaio-de-28112026) | A mesma credencial consultou dois veículos diferentes e recebeu HTTP 200 nas duas leituras. | O agente instalou a restrição por token. Na primeira consulta registrada depois da instalação, o OpenResty devolveu **HTTP 403**. |
+| [BOLA nos relatórios de mecânicos](docs/mitigacoes/bola/README.md#ensaio-de-relatórios-em-03122026) | A mesma credencial leu os relatórios de 1 a 5 em **7,6 segundos**. | O ID 5 acionou o alerta. O ID 6 ainda recebeu HTTP 200. O agente confirmou a instalação do bloqueio **1,28 s após o alerta**. A consulta ao ID 7 retornou **HTTP 500**. A causa desse código permaneceu indeterminada. |
+| [DoS no contato com o mecânico](docs/mitigacoes/dos/README.md) | A API aceitou **42 de 42 pedidos** da mesma origem em 27,44 s. | Ao atingir 40 pedidos em um minuto, a regra acionou o firewall. Nas **duas rodadas**, o agente instalou o bloqueio do IP em **744,7 ms em média após o alerta** e o removeu após cerca de dez minutos. |
+| [NoSQL Injection na validação de cupom](docs/mitigacoes/sql/README.md) | A aplicação recebeu um objeto no campo do código e devolveu um cupom e seu valor. | O OpenResty recusou a entrada suspeita com **HTTP 403** antes de encaminhá-la. Uma validação com código legítimo recebeu **HTTP 200**. |
+| [SQL Injection na aplicação de cupom](docs/mitigacoes/sql/README.md) | Uma resposta HTTP 400 expôs a versão do PostgreSQL no corpo da mensagem de erro. | O OpenResty recusou o pedido com **HTTP 403** antes que ele chegasse ao serviço. O Wazuh registrou a mesma tentativa na **regra 100133, nível 15**. |
+
+Agrupar as consultas de BOLA pelo token também resolveu um falso positivo específico. Duas pessoas na mesma rede, cada uma consultando o próprio veículo com sua credencial, deixaram de ser agrupadas apenas por compartilharem o IP.
+
+[Painel executivo com os cinco indicadores](docs/relatorios/EXECUTIVO.md#painel-executivo) · [Índice das evidências por cenário](docs/evidencias/README.md)
 
 ## Recomendações e relatórios
 
